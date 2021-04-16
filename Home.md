@@ -1,0 +1,1 @@
+This is the wiki for the Dutton Christian Middle School Robotics team's 2020-2021 repository. The goal of this wiki is to explain how the code is organized and why those choices were made.

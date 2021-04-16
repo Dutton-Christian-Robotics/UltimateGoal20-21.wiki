@@ -19,7 +19,7 @@ This class exists to create functionality for easy configuration of the robot. O
 * The class then declares multiple "get" methods that takes a configuration property string name, accesses the Field object stored in the hash, and then casting the result to the desired type.
 
 ## DefenderBotSystem
-This is a key abstract class that anchors all the specific functionality for the bot. By declaring this parent class, all subsystems have easy access to configuration information and the hardware map.
+This is a key abstract class that anchors all the specific functionality for the bot. By declaring this parent class, all subsystems have easy access to shared resources. Methods in the DefenderBot class simplify adding systems, boiling it down to specifying a class object for the desired system; the bot class takes care of "wiring" everything together.
 * Systems have access to a bot object, the hardware map from the OpMode, and the configuration object.
 * If a subsystem wants to implement logging, this abstract class has flags that can be used to control if logging is on or off.
 * The class has two "sleep" methods that simplify sleeping in subsystems. Both rely on the "sleep" method in DefenderBot. One version is called with a long, as usual. The other accepts a string which is used to retrieve a long from the configuration object.

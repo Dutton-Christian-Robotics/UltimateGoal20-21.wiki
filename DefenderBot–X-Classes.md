@@ -24,3 +24,6 @@ This is a key abstract class that anchors all the specific functionality for the
 * If a subsystem wants to implement logging, this abstract class has flags that can be used to control if logging is on or off.
 * The class has two "sleep" methods that simplify sleeping in subsystems. Both rely on the "sleep" method in DefenderBot. One version is called with a long, as usual. The other accepts a string which is used to retrieve a long from the configuration object.
 * The class has convenience methods for returning configuration information in particular types.
+
+## DefenderBotDrivetrain
+At the moment, this is the only type of system that also has an abstract parent class (apart from the DefenderBotSystem class). Currently this intermediate class is something of a placeholder and doesn't add specific functionality.
